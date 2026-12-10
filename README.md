@@ -1,5 +1,6 @@
 # EXP-1 - Design and Modeling of Retainer Clip Using 3DEXPERIENCE CATIA
-
+## NAME :
+## REGISTER NUMBER : 
 # AIM 
 To create a 3D solid model of a Retainer Clip using 3DEXPERIENCE CATIA with a central boss, through-hole, support legs, and edge slot using sketching and solid modeling features.
 
@@ -26,7 +27,7 @@ To create a 3D solid model of a Retainer Clip using 3DEXPERIENCE CATIA with a ce
 9. Verify all dimensions and constraints. Inspect the final model using isometric and orthographic views.
 
 10. Save the completed 3D model.
-11. 
+
 
 # OUTPUT
 
