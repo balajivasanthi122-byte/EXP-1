@@ -1,6 +1,8 @@
 # EXP-1 - Design and Modeling of Retainer Clip Using 3DEXPERIENCE CATIA
-## NAME :
-## REGISTER NUMBER : 
+### NAME : R. BALAJI
+### REGISTER NUMBER : 212224080009
+### SUBJECT : ADVANCED SOLID SURFACES
+### SUBJECT CODE : 19ME571
 # AIM 
 To create a 3D solid model of a Retainer Clip using 3DEXPERIENCE CATIA with a central boss, through-hole, support legs, and edge slot using sketching and solid modeling features.
 
