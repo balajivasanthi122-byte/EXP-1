@@ -33,6 +33,8 @@ To create a 3D solid model of a Retainer Clip using 3DEXPERIENCE CATIA with a ce
 
 # OUTPUT
 
+<img width="1600" height="1125" alt="image" src="https://github.com/user-attachments/assets/da5ae5e8-cb91-4314-9b33-e0de111d84ee" />
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/0d3b0830-fee3-4d21-beda-6b8a9c51eaf9" />
 <img width="1600" height="884" alt="image" src="https://github.com/user-attachments/assets/729f3c23-617a-4e35-8e87-911e428bf3d3" />
 
 # RESULT
